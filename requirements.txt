@@ -4,6 +4,7 @@ numpy
 scipy>=1.9
 plotly
 openpyxl
-# optional, only if you use the trained AI model + SHAP explanations
 joblib
 shap
+lightgbm
+scikit-learn
