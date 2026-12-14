@@ -1,0 +1,9 @@
+streamlit>=1.50
+pandas>=2.0
+numpy
+scipy>=1.9
+plotly
+openpyxl
+# optional, only if you use the trained AI model + SHAP explanations
+joblib
+shap
